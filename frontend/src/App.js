@@ -12,6 +12,7 @@ import EventsRoot from "./EventsRoot";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Error from "./pages/Error";
 import { action as ManipulateEventAction } from "./components/EventForm"
+import NewsletterPage, { action as newsletterAction } from './pages/Newsletter';
 // 1. Add five new (dummy) page components (content can be simple <h1> elements)
 //    - HomePage
 //    - EventsPage
@@ -62,6 +63,11 @@ const router = createBrowserRouter([
           },
           { path: "new", element: <NewEventPage />, action:ManipulateEventAction },
         ],
+      },
+      {
+        path: 'newsletter',
+        element: <NewsletterPage />,
+        action: newsletterAction,
       },
     ],
   },
